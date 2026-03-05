@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+*.log
+*.json
+!config/settings.json
+!config/security_vault.py
+config/risk_state_*.json
+config/accounts.json
+data/
+logs/
+.vscode/
+.idea/
+*.txt
+!requirements.txt
+!SYSTEM_DOCUMENTATION.md
+!V5_SYSTEM_EXPLAINER.md
